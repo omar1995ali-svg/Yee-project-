@@ -194,7 +194,53 @@ body::after {
   text-shadow: 0 2px 12px rgba(8,174,183,0.15);
 }
 
+.registration-box{
+  margin:25px 0;
+  padding:22px;
+  border:1px solid rgba(184,145,66,.35);
+  border-radius:18px;
+  background:rgba(255,247,231,.75);
+  text-align:center;
+  backdrop-filter:blur(8px);
+}
 
+.registration-icon{
+  font-size:34px;
+  margin-bottom:10px;
+}
+
+.registration-box h2{
+  color:#08AEB7;
+  font-size:26px;
+  margin:0;
+}
+
+.registration-box h3{
+  color:#B89142;
+  font-size:20px;
+  margin:8px 0 15px;
+}
+
+.registration-box p{
+  color:#555;
+  line-height:1.8;
+  margin-bottom:20px;
+}
+
+.register-btn{
+  display:inline-block;
+  padding:14px 28px;
+  background:#08AEB7;
+  color:white;
+  text-decoration:none;
+  border-radius:40px;
+  font-weight:bold;
+  transition:.3s;
+}
+
+.register-btn:hover{
+  background:#067E86;
+}
 </style>
 </head>
 <body>
@@ -208,6 +254,28 @@ body::after {
   </section>
 
   <div class="footer">TRABLUS · طرابلس</div>
+
+  <section class="registration-box">
+
+  <div class="registration-icon">🇹🇷</div>
+
+  <h2>Türkçe Kurslarına Kayıt</h2>
+
+  <h3>التسجيل في دورات اللغة التركية</h3>
+
+  <p>
+    Türkçe dil kursları için kayıtlar başlamıştır.<br>
+    تم فتح باب التسجيل في دورات اللغة التركية.
+  </p>
+
+  <a class="register-btn"
+     href="https://forms.gle/iFeM987RLkw3Q9me8"
+     target="_blank"
+     rel="noopener">
+     Kayıt Ol • سجل الآن
+  </a>
+
+</section>
 
   <nav class="links">
     <a class="link" href="mailto:trablus@yee.org.tr">
@@ -235,6 +303,6 @@ body::after {
       <span class="value">@yeelibya</span>
     </a>
   </nav>
-</main>
+  </main>
 </body>
 </html>
